@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "ameaca": "Força bruta no login",
+    "causa": "Tentativas repetidas de senha sem limite",
+    "ativo": "Contas de usuários",
+    "impacto": "Confidencialidade: acesso indevido a contas",
+    "controle": "Bloqueio após 3 tentativas e senha forte (preventivo)"
+  },
+  {
+    "id": 2,
+    "ameaca": "Credential stuffing",
+    "causa": "Reuso de senhas vazadas em outros sites",
+    "ativo": "Contas de clientes",
+    "impacto": "Confidencialidade: contas invadidas",
+    "controle": "Autenticação em dois fatores e alerta de login suspeito (preventivo e detectivo)"
+  },
+  {
+    "id": 3,
+    "ameaca": "DDoS",
+    "causa": "Excesso de requisições coordenadas",
+    "ativo": "Site da loja",
+    "impacto": "Disponibilidade: site fora do ar",
+    "controle": "Limite de requisições e proteção contra DDoS (preventivo)"
+  },
+  {
+    "id": 4,
+    "ameaca": "Entrada maliciosa nos formulários",
+    "causa": "Validação feita só no navegador (client-side)",
+    "ativo": "Banco de dados",
+    "impacto": "Integridade e Confidencialidade: dados alterados ou expostos",
+    "controle": "Validação no servidor e consultas parametrizadas (preventivo)"
+  },
+  {
+    "id": 5,
+    "ameaca": "Acesso sem permissão",
+    "causa": "Falta de verificação de perfil no servidor",
+    "ativo": "Área administrativa",
+    "impacto": "Confidencialidade e Integridade: dados e configurações acessados ou alterados",
+    "controle": "Matriz de permissões verificada no servidor (preventivo)"
+  }
+]

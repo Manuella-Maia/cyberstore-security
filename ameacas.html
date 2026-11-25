@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matriz de Ameaças e Controles (Arquivo Único)</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: #f8fafc;
+      color: #1e293b;
+      margin: 2rem;
+    }
+    h1 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+    }
+    .status {
+      margin-bottom: 1rem;
+      font-size: 0.95rem;
+      color: #475569;
+    }
+    .status.erro {
+      color: #b91c1c;
+      font-weight: 600;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #ffffff;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    th, td {
+      padding: 0.85rem 1rem;
+      text-align: left;
+      border-bottom: 1px solid #e2e8f0;
+      vertical-align: top;
+    }
+    th {
+      background-color: #0f172a;
+      color: #f8fafc;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    tr:hover td {
+      background-color: #f1f5f9;
+    }
+  </style>
+</head>
+<body>
+  <h1>Matriz de Riscos e Controles de Segurança</h1>
+  <p id="status" class="status">Carregando dados...</p>
+
+  <table id="tabela-ameacas" hidden>
+    <thead>
+      <tr>
+        <th>Ameaça</th>
+        <th>Causa</th>
+        <th>Ativo</th>
+        <th>Impacto</th>
+        <th>Controle</th>
+      </tr>
+    </thead>
+    <tbody id="tabela-corpo"></tbody>
+  </table>
+
+  <script>
+    const ENDPOINT_JSON = './data/ameacas.json';
+
+    function criarCelula(texto) {
+      const td = document.createElement('td');
+      td.textContent = texto;
+      return td;
+    }
+
+    function renderizarTabela(listaAmeacas) {
+      const tabela = document.getElementById('tabela-ameacas');
+      const tbody = document.getElementById('tabela-corpo');
+      const status = document.getElementById('status');
+
+      tbody.innerHTML = '';
+
+      listaAmeacas.forEach((item) => {
+        const tr = document.createElement('tr');
+        tr.appendChild(criarCelula(item.ameaca));
+        tr.appendChild(criarCelula(item.causa));
+        tr.appendChild(criarCelula(item.ativo));
+        tr.appendChild(criarCelula(item.impacto));
+        tr.appendChild(criarCelula(item.controle));
+        tbody.appendChild(tr);
+      });
+
+      status.hidden = true;
+      tabela.hidden = false;
+    }
+
+    async function carregarERenderizar() {
+      const status = document.getElementById('status');
+      try {
+        const resposta = await fetch(ENDPOINT_JSON);
+        if (!resposta.ok) {
+          throw new Error(`Erro HTTP ${resposta.status} ao buscar o JSON.`);
+        }
+        const dados = await resposta.json();
+        renderizarTabela(dados);
+      } catch (erro) {
+        status.textContent = `Falha ao carregar a tabela: ${erro.message}`;
+        status.classList.add('erro');
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', carregarERenderizar);
+  </script>
+</body>
+</html>
