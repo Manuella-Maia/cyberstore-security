@@ -1,0 +1,100 @@
+{
+    "malwares": [
+        {
+            "tipo": "Vírus",
+            "sintomas": [
+                "Arquivos podem ser modificados, corrompidos ou desaparecer.",
+                "O computador pode ficar lento ou apresentar travamentos inesperados.",
+                "Programas podem abrir ou executar ações sem a solicitação do usuário."
+            ],
+            "impactos": [
+                "Pode danificar ou apagar arquivos.",
+                "Pode comprometer o funcionamento do sistema operacional e de programas.",
+                "Pode se espalhar para outros arquivos e dispositivos, geralmente quando um arquivo infectado é executado."
+            ],
+            "prevencao": [
+                "Manter o sistema operacional e os programas atualizados.",
+                "Utilizar antivírus confiável e mantê-lo atualizado.",
+                "Evitar abrir anexos e arquivos recebidos de fontes desconhecidas.",
+                "Baixar programas somente de fontes confiáveis."
+            ]
+        },
+        {
+            "tipo": "Worm",
+            "sintomas": [
+                "A rede ou a conexão com a internet pode ficar mais lenta.",
+                "O computador pode apresentar lentidão e alto consumo de processamento ou memória.",
+                "Podem surgir atividades de rede desconhecidas."
+            ],
+            "impactos": [
+                "Pode se copiar e se espalhar automaticamente entre dispositivos e redes.",
+                "Pode consumir recursos do computador e da rede.",
+                "Pode facilitar a instalação de outros malwares ou causar interrupções em serviços."
+            ],
+            "prevencao": [
+                "Manter sistemas e aplicativos atualizados, corrigindo falhas de segurança.",
+                "Ativar e configurar corretamente o firewall.",
+                "Utilizar soluções de segurança atualizadas.",
+                "Evitar conectar dispositivos desconhecidos sem verificar sua segurança."
+            ]
+        },
+        {
+            "tipo": "Cavalo de Troia (Trojan Horse)",
+            "sintomas": [
+                "Aparecimento de programas ou processos desconhecidos.",
+                "Alterações inesperadas nas configurações do dispositivo.",
+                "Lentidão, falhas ou comportamentos incomuns do sistema."
+            ],
+            "impactos": [
+                "Pode permitir que invasores acessem o dispositivo ou controlem determinadas funções.",
+                "Pode instalar outros malwares.",
+                "Pode roubar informações, como senhas e dados pessoais."
+            ],
+            "prevencao": [
+                "Baixar aplicativos e arquivos apenas de fontes confiáveis.",
+                "Desconfiar de programas apresentados como gratuitos ou urgentes por sites desconhecidos.",
+                "Manter antivírus e sistema operacional atualizados.",
+                "Verificar permissões solicitadas pelos aplicativos antes de instalá-los."
+            ]
+        },
+        {
+            "tipo": "Ransomware",
+            "sintomas": [
+                "Arquivos deixam de abrir ou aparecem com extensões diferentes.",
+                "Pode surgir uma mensagem exigindo pagamento para liberar os arquivos.",
+                "O acesso a documentos ou ao próprio dispositivo pode ser bloqueado."
+            ],
+            "impactos": [
+                "Pode criptografar arquivos e impedir o acesso a eles.",
+                "Pode causar perda de dados e interrupção de atividades pessoais ou profissionais.",
+                "Em alguns casos, pode roubar informações e ameaçar divulgá-las."
+            ],
+            "prevencao": [
+                "Manter cópias de segurança (backups) regulares, armazenadas separadamente do dispositivo principal.",
+                "Não abrir links ou anexos suspeitos.",
+                "Manter sistemas, programas e soluções de segurança atualizados.",
+                "Utilizar senhas fortes e autenticação em dois fatores quando disponível."
+            ]
+        },
+        {
+            "tipo": "Spyware",
+            "sintomas": [
+                "Aparecimento de anúncios ou janelas inesperadas.",
+                "Redirecionamentos no navegador ou alterações na página inicial.",
+                "Consumo incomum de internet ou desempenho reduzido.",
+                "Alguns tipos podem não apresentar sinais visíveis."
+            ],
+            "impactos": [
+                "Pode monitorar atividades e hábitos de navegação.",
+                "Pode coletar informações pessoais, credenciais e dados financeiros.",
+                "Pode comprometer a privacidade e facilitar fraudes ou roubo de identidade."
+            ],
+            "prevencao": [
+                "Instalar programas somente de fontes confiáveis.",
+                "Ler as permissões e os termos apresentados durante instalações.",
+                "Manter navegador, sistema operacional e ferramentas de segurança atualizados.",
+                "Evitar clicar em anúncios, links e pop-ups suspeitos."
+            ]
+        }
+    ]
+}
