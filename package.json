@@ -1,0 +1,24 @@
+{
+  "name": "cyberstore-security",
+  "version": "1.0.0",
+  "description": "> **Missão CyberDev: Detetives do Código Malicioso**  \r > Projeto prático desenvolvido na unidade curricular **Fundamentos de Segurança da Tecnologia da Informação**.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Manuella-Maia/cyberstore-security.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Manuella-Maia/cyberstore-security/issues"
+  },
+  "homepage": "https://github.com/Manuella-Maia/cyberstore-security#readme"
+}
