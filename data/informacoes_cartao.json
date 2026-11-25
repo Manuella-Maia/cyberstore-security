@@ -95,6 +95,91 @@
                 "Manter navegador, sistema operacional e ferramentas de segurança atualizados.",
                 "Evitar clicar em anúncios, links e pop-ups suspeitos."
             ]
+        },
+        {
+            "tipo": "Keylogger",
+            "sintomas": [
+                "Atrasos na resposta durante a digitação ou lentidão no sistema.",
+                "Atividades desconhecidas em contas online após o uso do dispositivo.",
+                "Na maioria das vezes, opera de forma silenciosa sem sinais visíveis."
+            ],
+            "impactos": [
+                "Pode capturar senhas, dados bancários e mensagens digitadas.",
+                "Pode comprometer contas pessoais e corporativas."
+            ],
+            "prevencao": [
+                "Utilizar autenticação em dois fatores (2FA) e gerenciadores de senhas.",
+                "Manter antivírus e sistema operacional atualizados.",
+                "Evitar instalar programas de fontes não confiáveis."
+            ]
+        },
+        {
+            "tipo": "Rootkit",
+            "sintomas": [
+                "Ferramentas de segurança desativadas ou impedidas de executar.",
+                "Alterações persistentes nas configurações do sistema sem autorização.",
+                "Geralmente oculta sua presença, dificultando a detecção comum."
+            ],
+            "impactos": [
+                "Pode conceder controle administrativo oculto ao invasor.",
+                "Pode mascarar a execução de outros malwares no dispositivo."
+            ],
+            "prevencao": [
+                "Manter o sistema operacional e o firmware atualizados.",
+                "Utilizar recursos de inicialização segura (Secure Boot) e soluções anti-rootkit.",
+                "Restringir o uso de contas com privilégios de administrador."
+            ]
+        },
+        {
+            "tipo": "Backdoor",
+            "sintomas": [
+                "Conexões de rede suspeitas ou portas abertas sem justificativa.",
+                "Processos desconhecidos iniciando automaticamente com o sistema.",
+                "Alterações inesperadas em arquivos ou contas de usuário."
+            ],
+            "impactos": [
+                "Pode permitir acesso remoto não autorizado contornando a autenticação.",
+                "Pode facilitar a exfiltração de dados e o controle contínuo do dispositivo."
+            ],
+            "prevencao": [
+                "Configurar firewalls para bloquear conexões de entrada e saída não autorizadas.",
+                "Aplicar atualizações de segurança e corrigir vulnerabilidades rapidamente.",
+                "Monitorar logs de acesso e processos ativos no sistema."
+            ]
+        },
+        {
+            "tipo": "Botware",
+            "sintomas": [
+                "Alto consumo de CPU, memória e banda de rede mesmo com o dispositivo ocioso.",
+                "Comunicação de rede frequente com servidores externos desconhecidos.",
+                "Bloqueio do endereço IP em serviços devido ao envio automatizado de tráfego."
+            ],
+            "impactos": [
+                "Pode integrar o dispositivo a uma rede zumbi (botnet) controlada remotamente.",
+                "Pode ser usado para disparar ataques distribuídos (DDoS) ou envio de spam."
+            ],
+            "prevencao": [
+                "Manter sistemas operacionais e aplicações atualizados.",
+                "Utilizar firewalls e soluções de segurança com monitoramento de rede.",
+                "Evitar clicar em links suspeitos ou baixar anexos desconhecidos."
+            ]
+        },
+        {
+            "tipo": "Adware",
+            "sintomas": [
+                "Exibição excessiva de janelas pop-up e banners publicitários.",
+                "Alteração não autorizada da página inicial ou do buscador padrão do navegador.",
+                "Lentidão na navegação e instalação de extensões desconhecidas."
+            ],
+            "impactos": [
+                "Pode degradar o desempenho do navegador e a experiência de uso.",
+                "Pode rastrear hábitos de navegação e redirecionar para sites maliciosos."
+            ],
+            "prevencao": [
+                "Ler atentamente as etapas de instalação de programas gratuitos para recusar ofertas extras.",
+                "Instalar extensões apenas de lojas oficiais e revisar permissões.",
+                "Manter o navegador e o antimalware atualizados."
+            ]
         }
     ]
 }
