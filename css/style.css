@@ -1,0 +1,140 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+header {
+    background-color: #24364b;
+    color: white;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+}
+
+.brand {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.links a {
+    margin-left: 15px;
+}
+
+.links a:hover, .links a[aria-current="page"] {
+    text-decoration: underline;
+}
+
+.hero, .page-heading {
+    padding: 25px 0;
+}
+
+h1, h2 {
+    color: #24364b;
+}
+
+.button {
+    display: inline-block;
+    background-color: #24364b;
+    color: white;
+    padding: 10px 16px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.button:hover {
+    background-color: #385574;
+}
+
+.filters {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.filters div {
+    flex: 1;
+    min-width: 200px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    font: inherit;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+    gap: 15px;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 20px;
+}
+
+.card h2, .card h3 {
+    margin-top: 12px;
+}
+
+.tag, .number {
+    font-size: 13px;
+    color: #666;
+}
+
+.number {
+    float: right;
+}
+
+dt {
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+dd {
+    margin: 5px 0;
+}
+
+footer {
+    border-top: 1px solid #ccc;
+    margin-top: 35px !important;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 14px;
+}
+
+[hidden] {
+    display: none !important;
+}
