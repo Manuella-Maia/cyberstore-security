@@ -20,5 +20,8 @@
   "bugs": {
     "url": "https://github.com/Manuella-Maia/cyberstore-security/issues"
   },
-  "homepage": "https://github.com/Manuella-Maia/cyberstore-security#readme"
+  "homepage": "https://github.com/Manuella-Maia/cyberstore-security#readme",
+  "devDependencies": {
+    "vite": "^8.4.0"
+  }
 }
