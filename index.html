@@ -56,7 +56,12 @@
     <footer class="container">CyberStore Security · SENAI — Missão CyberDev<br>Protótipo educativo, não é uma ferramenta
         de proteção real.
     </footer>
-
+    <script defer>
+        let cadastrado = sessionStorage.getItem("cadastrado");
+        if (cadastrado !== "OK") {
+    window.location.replace("/login.html");
+  }
+    </script>
     <script type="module" src="js/main.js"></script>
 </body>
 

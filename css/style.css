@@ -329,3 +329,154 @@ footer {
     text-align: center;
     font-size: 14px;
 }
+/* Tela de Login */
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.login-container {
+  width: 100%;
+  max-width: 400px;
+}
+
+.login-card {
+  background-color: rgb(36, 54, 75);
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 32px 28px;
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.login-header .tag {
+  display: inline-block;
+  background-color: rgb(36, 54, 75);
+  color: #38bdf8;
+  font-size: 0.72rem;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+.login-header h1 {
+  font-size: 1.5rem;
+  color: #f8fafc;
+  margin-bottom: 6px;
+}
+
+.login-header p {
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 0.88rem;
+  font-weight: bold;
+  color: #cbd5e1;
+}
+
+.form-group input {
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #334155;
+  background-color: #0f172a;
+  color: #f8fafc;
+  font-size: 0.95rem;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #38bdf8;
+}
+
+.form-options {
+  display: flex;
+  align-items: center;
+  font-size: 0.84rem;
+  color: #cbd5e1;
+  width: 100%;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+.session-button-input{
+    width: auto;
+}
+
+.forgot-link {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
+
+.btn-full {
+  width: 100%;
+  padding: 15px 0;
+  text-align: center;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  margin-top: 4px;
+  transition: opacity 0.2s;
+}
+.btn-full:hover{
+    opacity: 0.9;
+}
+.btn-full:active{
+    opacity: 0.8;
+}
+
+.login-footer {
+  margin-top: 20px;
+  padding-top: 14px;
+  border-top: 1px solid #334155;
+  text-align: center;
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+.login-container {
+  width: 100%;
+  max-width: 440px;
+}
+
+.form-group select {
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #334155;
+  background-color: #0f172a;
+  color: #f8fafc;
+  font-size: 0.95rem;
+}
+
+.form-group select:focus {
+  outline: none;
+  border-color: #38bdf8;
+}
