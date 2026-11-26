@@ -2,6 +2,8 @@
     "malwares": [
         {
             "tipo": "Vírus",
+            "categoria": "Infecção",
+            "descricao": "Infecta arquivos ou programas hospedeiros.",
             "sintomas": [
                 "Arquivos podem ser modificados, corrompidos ou desaparecer.",
                 "O computador pode ficar lento ou apresentar travamentos inesperados.",
@@ -21,6 +23,8 @@
         },
         {
             "tipo": "Worm",
+            "categoria": "Propagação",
+            "descricao": "Pode se propagar automaticamente.",
             "sintomas": [
                 "A rede ou a conexão com a internet pode ficar mais lenta.",
                 "O computador pode apresentar lentidão e alto consumo de processamento ou memória.",
@@ -40,6 +44,8 @@
         },
         {
             "tipo": "Cavalo de Troia (Trojan Horse)",
+            "categoria": "Disfarce",
+            "descricao": "Disfarça-se de programa legítimo.",
             "sintomas": [
                 "Aparecimento de programas ou processos desconhecidos.",
                 "Alterações inesperadas nas configurações do dispositivo.",
@@ -59,6 +65,8 @@
         },
         {
             "tipo": "Ransomware",
+            "categoria": "Extorsão",
+            "descricao": "Bloqueia dados ou serviços para extorsão.",
             "sintomas": [
                 "Arquivos deixam de abrir ou aparecem com extensões diferentes.",
                 "Pode surgir uma mensagem exigindo pagamento para liberar os arquivos.",
@@ -78,6 +86,8 @@
         },
         {
             "tipo": "Spyware",
+            "categoria": "Espionagem",
+            "descricao": "Espiona informações.",
             "sintomas": [
                 "Aparecimento de anúncios ou janelas inesperadas.",
                 "Redirecionamentos no navegador ou alterações na página inicial.",
@@ -98,6 +108,8 @@
         },
         {
             "tipo": "Keylogger",
+            "categoria": "Espionagem",
+            "descricao": "Registra digitação.",
             "sintomas": [
                 "Atrasos na resposta durante a digitação ou lentidão no sistema.",
                 "Atividades desconhecidas em contas online após o uso do dispositivo.",
@@ -115,6 +127,8 @@
         },
         {
             "tipo": "Rootkit",
+            "categoria": "Ocultação",
+            "descricao": "Oculta atividades.",
             "sintomas": [
                 "Ferramentas de segurança desativadas ou impedidas de executar.",
                 "Alterações persistentes nas configurações do sistema sem autorização.",
@@ -132,6 +146,8 @@
         },
         {
             "tipo": "Backdoor",
+            "categoria": "Acesso indevido",
+            "descricao": "Contorna controles de acesso.",
             "sintomas": [
                 "Conexões de rede suspeitas ou portas abertas sem justificativa.",
                 "Processos desconhecidos iniciando automaticamente com o sistema.",
@@ -149,6 +165,8 @@
         },
         {
             "tipo": "Botware",
+            "categoria": "Automação",
+            "descricao": "Realiza automação prejudicial.",
             "sintomas": [
                 "Alto consumo de CPU, memória e banda de rede mesmo com o dispositivo ocioso.",
                 "Comunicação de rede frequente com servidores externos desconhecidos.",
@@ -166,6 +184,8 @@
         },
         {
             "tipo": "Adware",
+            "categoria": "Publicidade",
+            "descricao": "Exibe publicidade invasiva.",
             "sintomas": [
                 "Exibição excessiva de janelas pop-up e banners publicitários.",
                 "Alteração não autorizada da página inicial ou do buscador padrão do navegador.",
