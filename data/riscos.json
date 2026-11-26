@@ -1,0 +1,37 @@
+[
+    {
+        "ameacaId": 1,
+        "probabilidade": 4,
+        "impacto": 3,
+        "justificativaProbabilidade": "Ataques automáticos frequentes sem limite de tentativas.",
+        "justificativaImpacto": "Compromete apenas a conta invadida."
+    },
+    {
+        "ameacaId": 2,
+        "probabilidade": 5,
+        "impacto": 4,
+        "justificativaProbabilidade": "Alta incidência de vazamentos e reuso de senhas.",
+        "justificativaImpacto": "Invasão em massa de contas reais e fraudes."
+    },
+    {
+        "ameacaId": 3,
+        "probabilidade": 3,
+        "impacto": 4,
+        "justificativaProbabilidade": "Exige rede botnet, mas é comum em lojas.",
+        "justificativaImpacto": "Tira o site do ar e paralisa as vendas."
+    },
+    {
+        "ameacaId": 4,
+        "probabilidade": 4,
+        "impacto": 5,
+        "justificativaProbabilidade": "Fácil de explorar burlando o navegador.",
+        "justificativaImpacto": "Permite SQL Injection e vazamento total do banco."
+    },
+    {
+        "ameacaId": 5,
+        "probabilidade": 3,
+        "impacto": 5,
+        "justificativaProbabilidade": "Explorável ao acessar URLs internas sem validação.",
+        "justificativaImpacto": "Controle total do painel e de todos os usuários."
+    }
+]

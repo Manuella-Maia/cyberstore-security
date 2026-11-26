@@ -320,6 +320,42 @@ select {
     background-color: #f1f5f9;
 }
 
+/* ---------- Página de gestão de riscos ---------- */
+
+.indice-pagina {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.indice-pagina a {
+    color: var(--cor-primaria);
+    font-weight: bold;
+}
+
+.secao-gestao {
+    margin-top: 30px;
+}
+
+.secao-gestao h2 {
+    margin-bottom: 0.5rem;
+    font-size: 1.25rem;
+}
+
+.descricao-secao {
+    margin: 0 0 1rem;
+    font-size: 0.95rem;
+    color: #475569;
+}
+
+.card ol {
+    margin: 0;
+    padding-left: 20px;
+}
+
 /* ---------- Rodapé ---------- */
 
 footer {

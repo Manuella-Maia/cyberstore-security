@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gestão de riscos da CyberStore: ativos, escopo, riscos e plano de tratamento.">
+    <title>Gestão de Riscos | CyberStore Security</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body data-pagina="gestao-riscos">
+    <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+    <header>
+        <nav class="container nav" aria-label="Principal">
+            <a class="brand" href="index.html">CyberStore <span class="accent">Security</span></a>
+            <div class="links">
+                <a href="index.html">Início</a>
+                <a href="malware.html">Malwares</a>
+                <a href="ameacas.html">Tabela de Ameaças</a>
+                <a href="gestao-riscos.html" aria-current="page">Gestão de Riscos</a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="conteudo" class="container">
+        <section class="hero">
+            <h1 class="titulo-compacto">Gestão de Riscos de Segurança</h1>
+            <p class="lead">Ativos, escopo, riscos e plano de tratamento da CyberStore.</p>
+            <ul class="indice-pagina" aria-label="Nesta página">
+                <li><a href="#ativos">Ativos</a></li>
+                <li><a href="#escopo">Escopo e objetivos</a></li>
+                <li><a href="#riscos">Riscos</a></li>
+                <li><a href="#painel">Painel</a></li>
+            </ul>
+        </section>
+
+        <!-- ATIVOS (tarefa 2.3.12) — dados em data/ativos.json -->
+        <section class="secao-gestao" id="ativos" aria-labelledby="titulo-ativos">
+            <h2 id="titulo-ativos">Ativos</h2>
+            <p class="descricao-secao">Estação, repositório, banco, servidor e credenciais, com tipo e responsável.</p>
+            <p id="status-ativos" class="status" role="status">Carregando dados...</p>
+            <div class="tabela-wrapper" id="area-ativos" hidden>
+                <table class="tabela">
+                    <caption class="sr-only">Ativos da empresa, com tipo e responsável</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Ativo</th>
+                            <th scope="col">Tipo</th>
+                            <th scope="col">Responsável</th>
+                        </tr>
+                    </thead>
+                    <tbody id="corpo-ativos"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- ESCOPO E OBJETIVOS (tarefa 2.3.13) — dados em data/escopo.json -->
+        <section class="secao-gestao" id="escopo" aria-labelledby="titulo-escopo">
+            <h2 id="titulo-escopo">Escopo e objetivos de segurança</h2>
+            <p class="descricao-secao">O que está dentro e fora da proteção e os três objetivos de segurança da empresa.</p>
+            <p id="status-escopo" class="status" role="status">Carregando dados...</p>
+            <div class="cards" id="area-escopo" hidden>
+                <article class="card">
+                    <h3>Escopo</h3>
+                    <p id="escopo-texto"></p>
+                </article>
+                <article class="card">
+                    <h3>Objetivos de segurança</h3>
+                    <ol id="objetivos-lista"></ol>
+                </article>
+            </div>
+        </section>
+
+        <!-- RISCOS (tarefa 2.3.14) — dados em data/riscos.json -->
+        <section class="secao-gestao" id="riscos" aria-labelledby="titulo-riscos">
+            <h2 id="titulo-riscos">Riscos</h2>
+            <p class="descricao-secao">Probabilidade (P) e impacto (I) de 1 a 5. Nível pelo produto P × I:
+                1–4 baixo, 5–9 moderado, 10–15 alto, 16–25 crítico.</p>
+            <p id="status-riscos" class="status" role="status">Carregando dados...</p>
+            <div class="tabela-wrapper" id="area-riscos" hidden>
+                <table class="tabela">
+                    <caption class="sr-only">Riscos com causa, probabilidade, impacto, nível e medida proposta</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Risco</th>
+                            <th scope="col">Ativo</th>
+                            <th scope="col">Causa</th>
+                            <th scope="col">P</th>
+                            <th scope="col">I</th>
+                            <th scope="col">Total</th>
+                            <th scope="col">Nível</th>
+                            <th scope="col">Medida proposta</th>
+                            <th scope="col">Justificativa das notas</th>
+                        </tr>
+                    </thead>
+                    <tbody id="corpo-riscos"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- PAINEL (tarefa 2.3.15) — dados em data/tratamentos.json -->
+        <section class="secao-gestao" id="painel" aria-labelledby="titulo-painel">
+            <h2 id="titulo-painel">Painel de riscos</h2>
+            <p class="descricao-secao">Plano de tratamento: responsável, prazo e evidência de cada risco.</p>
+            <!-- 2.3.15: o resumo de riscos por nível entra aqui, antes da tabela de tratamentos. -->
+            <p id="status-painel" class="status" role="status">Carregando dados...</p>
+            <div class="tabela-wrapper" id="area-painel" hidden>
+                <table class="tabela">
+                    <caption class="sr-only">Tratamento de cada risco, com responsável, prazo e evidência</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Risco</th>
+                            <th scope="col">Tratamento</th>
+                            <th scope="col">Responsável</th>
+                            <th scope="col">Prazo</th>
+                            <th scope="col">Evidência</th>
+                        </tr>
+                    </thead>
+                    <tbody id="corpo-painel"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer class="container">CyberStore Security · SENAI — Missão CyberDev<br>Protótipo educativo, não é uma ferramenta
+        de proteção real.
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>
