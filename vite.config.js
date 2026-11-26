@@ -24,6 +24,6 @@ export default defineConfig({
         environment: 'jsdom', // Simula o navegador (window, document)
         globals: true,        // Permite usar describe, it, expect sem importar em todo arquivo
         setupFiles: './vitest.setup.js', // Carrega configurações extras antes dos testes
-        include: ['test/**/*.{test,spec}.{js,ts}'], // Onde procurar os testes
+        include: ['tests/**/*.{test,spec}.{js,ts}'], // Onde procurar os testes
     },
 });
