@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "ativo": "Estação de trabalho",
+    "tipo": "Hardware",
+    "responsavel": "Equipe de TI"
+  },
+  {
+    "ativo": "Repositório GitHub",
+    "tipo": "Informação / código-fonte",
+    "responsavel": "Equipe de desenvolvimento"
+  },
+  {
+    "ativo": "Banco de dados",
+    "tipo": "Informação / dados",
+    "responsavel": "Administrador do banco de dados"
+  },
+  {
+    "ativo": "Servidor Amazon EC2",
+    "tipo": "Infraestrutura de TI",
+    "responsavel": "Administrador de infraestrutura"
+  },
+  {
+    "ativo": "Credenciais",
+    "tipo": "Informação de autenticação (ex.: contas de usuários)",
+    "responsavel": "Responsável pela segurança da informação"
+  }
+]
