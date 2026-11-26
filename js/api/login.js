@@ -1,73 +1,86 @@
 const ARQUIVO_CADASTROS = "../data/cadastros.json";
+let tentativaslogin = 0
 
 async function buscarCadastros() {
-  const resposta = await fetch(ARQUIVO_CADASTROS);
+    const resposta = await fetch(ARQUIVO_CADASTROS);
 
-  if (!resposta.ok) {
-    throw new Error(`Erro ao buscar os cadastros. Status: ${resposta.status}`);
-  }
+    if (!resposta.ok) {
+        throw new Error(`Erro ao buscar os cadastros. Status: ${resposta.status}`);
+    }
 
-  const dados = await resposta.json();
-  return dados;
+    const dados = await resposta.json();
+    return dados;
 }
 
 // Função auxiliar para exibir mensagens coloridas na tela
 function mostrarFeedback(mensagem, tipo = "erro") {
-  const feedback = document.querySelector("#feedback");
-  feedback.textContent = mensagem;
-  feedback.style.color = tipo === "sucesso" ? "#16a34a" : "#dc2626";
+    const feedback = document.querySelector("#feedback");
+    feedback.textContent = mensagem;
+    feedback.style.color = tipo === "sucesso" ? "#16a34a" : "#dc2626";
 }
 
 async function login(event) {
-  event.preventDefault();
+    event.preventDefault();
+    // Lê o número de tentativas salvas (ou começa em 0 se ainda não houver nenhuma)
+    const tentativas = Number(sessionStorage.getItem("tentativasLogin")) || 0;
+    const btnEntrar = document.querySelector("#btnEntrar");
 
-  const email = document.querySelector("#email").value.trim();
-  const senha = document.querySelector("#senha").value;
-  const btnEntrar = document.querySelector("#btnEntrar");
-
-  // 1. Validação de campos vazios
-  if (!email || !senha) {
-    mostrarFeedback("Preencha o e-mail e a senha.");
-    return;
-  }
-
-  // 2. Validação básica de formato de e-mail
-  if (!email.includes("@") || !email.includes(".")) {
-    mostrarFeedback("Digite um endereço de e-mail válido.");
-    return;
-  }
-
-  try {
-    // Feedback de carregamento e bloqueio de cliques duplos
-    btnEntrar.disabled = true;
-    btnEntrar.textContent = "Verificando...";
-    mostrarFeedback("");
-
-    const cadastros = await buscarCadastros();
-
-    // Compara o e-mail ignorando maiúsculas/minúsculas
-    const cadastrado = cadastros.find(
-      (usuario) =>
-        usuario.email.toLowerCase() === email.toLowerCase() &&
-        usuario.senha === senha
-    );
-
-    if (cadastrado) {
-      sessionStorage.setItem("cadastrado", "OK");
-      mostrarFeedback("Login realizado! Redirecionando...", "sucesso");
-
-      setTimeout(() => {
-        window.location.replace("/index.html");
-      }, 1000);
+    if (tentativas >= 3) {
+        // Bloqueia o botão
+        btnEntrar.disabled = true;
+        mostrarFeedback("Acesso bloqueado após 3 tentativas.");
+        return
     } else {
-      mostrarFeedback("E-mail ou senha incorretos.");
+        // Mantém o botão liberado
+        btnEntrar.disabled = false;
     }
-  } catch (erro) {
-    console.error(erro);
-    mostrarFeedback("Erro ao carregar os dados de acesso. Tente novamente.");
-  } finally {
-    // Reativa o botão caso o login falhe
-    btnEntrar.disabled = false;
-    btnEntrar.textContent = "Entrar";
-  }
+
+
+    const email = document.querySelector("#email").value.trim();
+    const senha = document.querySelector("#senha").value;
+
+
+    // 1. Validação de campos vazios
+    if (!email || !senha) {
+        mostrarFeedback("Preencha o e-mail e a senha.");
+        return;
+    }
+
+    // 2. Validação básica de formato de e-mail
+    if (!email.includes("@") || !email.includes(".")) {
+        mostrarFeedback("Digite um endereço de e-mail válido.");
+        return;
+    }
+
+    try {
+        // Feedback de carregamento e bloqueio de cliques duplos
+     
+        mostrarFeedback("");
+
+        const cadastros = await buscarCadastros();
+
+        // Compara o e-mail ignorando maiúsculas/minúsculas
+        const cadastrado = cadastros.find(
+            (usuario) =>
+                usuario.email.toLowerCase() === email.toLowerCase() &&
+                usuario.senha === senha
+        );
+
+        if (cadastrado) {
+            sessionStorage.setItem("cadastrado", "OK");
+            mostrarFeedback("Login realizado! Redirecionando...", "sucesso");
+
+            setTimeout(() => {
+                window.location.replace("/index.html");
+            }, 1000);
+        } else {
+            mostrarFeedback("E-mail ou senha incorretos.");
+            tentativaslogin++;
+            sessionStorage.setItem("tentativasLogin", tentativaslogin);
+            
+        }
+    } catch (erro) {
+        console.error(erro);
+        mostrarFeedback("Erro ao carregar os dados de acesso. Tente novamente.");
+    }
 }
