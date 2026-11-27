@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberStore Security | Acesso Restrito</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="login-page">
+    <main class="login-container">
+        <section class="login-card">
+            <div class="login-header">
+                <span class="tag">CYBERDEV &bull; AMBIENTE SIMULADO</span>
+                <h1>CyberStore Security</h1>
+                <p>Acesse a central de investigação e prevenção</p>
+            </div>
+
+            <form action="index.html" method="get" class="login-form">
+                <div class="form-group">
+                    <label for="email">E-mail corporativo</label>
+                    <input type="email" id="email" name="email" placeholder="detetive@cyberstore.local" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="senha">Senha</label>
+                    <input type="password" id="senha" name="senha" placeholder="••••••••" required>
+                </div>
+                <p id="feedback" style="margin-top: 10px; font-weight: bold;"></p>
+
+
+
+                <button onclick="login(event)" class="btn btn-full" id="btnEntrar">Entrar no Sistema</button>
+            </form>
+
+
+        </section>
+    </main>
+
+
+    <script src="js/api/login.js"></script>
+</body>
+
+</html>
