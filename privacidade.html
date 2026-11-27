@@ -37,6 +37,34 @@
         </section>
 
         <!-- Cadastro -->
+        <section class="secao-gestao" id="cadastro" aria-labelledby="titulo-cadastro">
+            <h2 id="titulo-cadastro">Cadastro de compra com entrega</h2>
+            <p class="descricao-secao">Exemplo educativo com minimização de dados: a partir de um rascunho fictício com
+                campos excessivos (como CPF, data de nascimento e telefone), foram mantidos apenas os dados necessários
+                para a entrega da compra. Formulário ilustrativo com dados fictícios; nada é enviado ou salvo.</p>
+            <article class="card">
+                <form class="login-form form-pb" novalidate data-demo-form="privacidade-cadastro">
+                    <div class="form-group">
+                        <label for="cadastro-nome">Nome completo</label>
+                        <input id="cadastro-nome" name="nome" type="text" placeholder="Ex.: Mariana Silva (fictício)"
+                            autocomplete="off" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cadastro-email">E-mail</label>
+                        <input id="cadastro-email" name="email" type="email"
+                            placeholder="Ex.: mariana.exemplo@cyberstore.local (fictício)" autocomplete="off" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cadastro-endereco">Endereço de entrega</label>
+                        <input id="cadastro-endereco" name="endereco" type="text"
+                            placeholder="Ex.: Rua das Flores, 123 - Centro, Belo Horizonte - MG (fictício)"
+                            autocomplete="off" required>
+                    </div>
+                    <p id="cadastro-feedback" class="status form-pb-status" role="status" aria-live="polite" hidden></p>
+                    <button type="button" id="cadastro-validar-btn" class="button form-pb-btn">Validar dados localmente</button>
+                </form>
+            </article>
+        </section>
 
         <!-- Aviso de privacidade -->
 
