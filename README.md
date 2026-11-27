@@ -23,27 +23,53 @@ A partir desse cenário simulado (com indícios de **Trojan**), a equipe assumiu
 
 ```text
 cyberstore-security/
-├── index.html                  # Portal principal e visão geral da CyberStore
-├── malware.html                # Catálogo educativo de malwares, filtros e ocorrências
-├── ameacas.html                # Matriz de ameaças, causas, ativos, impactos e controles
-├── login.html                  # Simulador de autenticação e bloqueio após 3 tentativas
-├── permissoes.html             # Matriz de permissões (Cliente vs. Administrador)
+├── .gitignore
+├── index.html
+├── malware.html
+├── ameacas.html
+├── gestao-riscos.html
+├── privacidade.html
+├── login.html
+├── permissoes.html
+├── README.md
+├── package.json
+├── package-lock.json
+├── vite.config.js
+├── vitest.setup.js
 ├── css/
-│   └── style.css               # Estilização global e responsiva
+│   └── style.css
 ├── data/
-│   ├── ameacas.json            # Base de dados da matriz de ameaças
-│   ├── malwares-parte1.json    # Vírus, Worm, Trojan, Ransomware e Spyware
-│   ├── malwares-parte2.json    # Keylogger, Rootkit, Backdoor, Bot e Adware
-│   └── ocorrencias.json        # Simulações de incidentes para diagnóstico
+│   ├── ameacas.json
+│   ├── ativos.json
+│   ├── cadastros.json
+│   ├── controles_iso27002.json
+│   ├── escopo.json
+│   ├── informacoes_cartao.json
+│   ├── riscos.json
+│   └── tratamentos.json
 ├── js/
-│   ├── api/                    # Camada de consumo dos arquivos JSON (fetch)
-│   ├── ui/                     # Camada de renderização de tabelas e cartões no DOM
-│   ├── modules/                # Regras de filtro, autenticação e controle de acesso
-│   └── main.js                 # Orquestração das páginas
+│   ├── main.js
+│   ├── api/
+│   │   ├── dados.js
+│   │   └── login.js
+│   ├── modules/
+│   │   ├── filtro.js
+│   │   └── riscos.js
+│   └── ui/
+│       ├── cartoes.js
+│       ├── catalogo.js
+│       ├── gestaoRiscos.js
+│       └── tabelaAmeacas.js
+├── tests/
+│   └── login/
+│       └── login.test.js
 └── docs/
-    ├── pesquisas/              # Fundamentação teórica e referências bibliográficas
-    ├── testes/                 # Roteiros de testes, falhas identificadas e correções
-    └── evidencias/             # Capturas de tela das entregas e validações
+    ├── evidencias/
+    │   └── tabela-ameacas.png
+    ├── pesquisas/
+    │   └── .gitkeep
+    └── testes/
+        └── tela-de-login.md
 ```
 
 ---
