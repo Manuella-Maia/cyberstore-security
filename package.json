@@ -1,24 +1,40 @@
 {
   "name": "cyberstore-security",
   "version": "1.0.0",
-  "description": "> **Missão CyberDev: Detetives do Código Malicioso**  \r > Projeto prático desenvolvido na unidade curricular **Fundamentos de Segurança da Tecnologia da Informação**.",
-  "main": "index.js",
+  "private": true,
+  "description": "Missão CyberDev: Detetives do Código Malicioso. Projeto prático desenvolvido na unidade curricular Fundamentos de Segurança da Tecnologia da Informação.",
+  "type": "module",
   "directories": {
     "doc": "docs"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "vite --open",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Manuella-Maia/cyberstore-security.git"
   },
-  "keywords": [],
+  "keywords": [
+    "seguranca-da-informacao",
+    "malware",
+    "gestao-de-riscos",
+    "projeto-educativo"
+  ],
   "author": "",
   "license": "ISC",
-  "type": "module",
   "bugs": {
     "url": "https://github.com/Manuella-Maia/cyberstore-security/issues"
   },
-  "homepage": "https://github.com/Manuella-Maia/cyberstore-security#readme"
+  "homepage": "https://github.com/Manuella-Maia/cyberstore-security#readme",
+  "devDependencies": {
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/user-event": "^14.6.13",
+    "jsdom": "^29.1.1",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
 }
