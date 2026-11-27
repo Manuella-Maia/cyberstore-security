@@ -48,48 +48,48 @@
     ],
     "controles_organizacionais": [
       {
-        "controle": "Controle 5.x – Nome do controle",
-        "finalidade": "",
-        "risco_tratado": "",
-        "acao": "",
-        "evidencia": ""
+        "controle": "Controle 5.1 – Políticas de segurança da informação",
+        "finalidade": "Estabelecer diretrizes e regras que orientem a organização na proteção de suas informações. As políticas devem definir o que é permitido, quais são as responsabilidades dos envolvidos e quais procedimentos precisam ser seguidos.",
+        "risco_tratado": "Ausência de regras claras, utilização inadequada de informações, compartilhamento indevido de dados e práticas inseguras por falta de orientação.",
+        "acao": "Elaborar e implementar uma política de segurança da informação contendo orientações sobre uso dos sistemas, proteção de senhas, compartilhamento de arquivos, acesso aos dados e comunicação de incidentes.",
+        "evidencia": "Documento formal da política de segurança da informação, registro de aprovação pela gestão, histórico de revisões e comprovantes de comunicação aos colaboradores."
       },
       {
-        "controle": "Controle 5.x – Nome do controle",
-        "finalidade": "",
-        "risco_tratado": "",
-        "acao": "",
-        "evidencia": ""
+        "controle": "Controle 5.2 – Papéis e responsabilidades de segurança da informação",
+        "finalidade": "Dentro da organização, cada pessoa ou equipe deve compreender suas atribuições e saber quais atividades deve executar para contribuir com a proteção dos recursos e das informações.",
+        "risco_tratado": "Falta de responsáveis pela segurança dos ativos, tarefas não executadas, falhas de comunicação e ausência de acompanhamento quando ocorre algum problema de segurança.",
+        "acao": "Identificar as funções envolvidas na segurança da informação e atribuir responsabilidades específicas.",
+        "evidencia": "Documento com a definição dos papéis e responsabilidades, organograma, matriz de responsabilidades e registros de comunicação das atribuições aos envolvidos."
       },
       {
-        "controle": "Controle 5.x – Nome do controle",
-        "finalidade": "",
-        "risco_tratado": "",
-        "acao": "",
-        "evidencia": ""
+        "controle": "Controle 5.15 – Controle de acesso",
+        "finalidade": "Garantir que o acesso às informações, sistemas e recursos da organização seja concedido somente a pessoas autorizadas, de acordo com suas necessidades e responsabilidades.",
+        "risco_tratado": "Acesso não autorizado a informações confidenciais, exposição de dados, alteração indevida de registros, utilização indevida de contas e comprometimento dos sistemas.",
+        "acao": "Implementar regras de acesso baseadas nas funções dos usuários, concedendo somente as permissões necessárias para cada atividade. ",
+        "evidencia": "Matriz de permissões, registros de usuários cadastrados, histórico de concessão e remoção de acessos e relatórios de revisão das permissões."
       }
     ],
     "controles_pessoas": [
       {
-        "controle": "Controle 6.x – Nome do controle",
-        "finalidade": "",
-        "risco_tratado": "",
-        "acao": "",
-        "evidencia": ""
+        "controle": "Controle 6.2 – Termos e condições de emprego",
+        "finalidade": "Garantir que as responsabilidades relacionadas à segurança da informação estejam claramente estabelecidas nos contratos ou acordos de trabalho. ",
+        "risco_tratado": "Desconhecimento das responsabilidades de segurança, utilização inadequada de informações corporativas, descumprimento de regras internas e divulgação indevida de dados por falta de orientação formal.",
+        "acao": "Incluir nos contratos ou documentos de contratação cláusulas que estabeleçam as responsabilidades dos colaboradores em relação à segurança da informação, como proteger credenciais.",
+        "evidencia": "Contratos de trabalho, termos de ciência das responsabilidades, documentos de integração e registros de aceite das políticas internas."
       },
       {
-        "controle": "Controle 6.x – Nome do controle",
-        "finalidade": "",
-        "risco_tratado": "",
-        "acao": "",
-        "evidencia": ""
+        "controle": "Controle 6.3 –  Conscientização, educação e treinament o em segurança da informação",
+        "finalidade": "Desenvolver o conhecimento dos colaboradores sobre segurança da informação, preparando-os para reconhecer ameaças, compreender os riscos e adotar comportamentos seguros durante suas atividades. ",
+        "risco_tratado": "Erros humanos, golpes de phishing, engenharia social, compartilhamento de senhas, abertura de arquivos maliciosos e exposição acidental de informações.",
+        "acao": "Promover treinamentos, campanhas educativas e orientações periódicas sobre temas como criação de senhas seguras e identificação de situações suspeitas.",
+        "evidencia": "Listas de presença, certificados de participação, materiais educativos, registros dos treinamentos realizados e resultados de avaliações de aprendizagem."
       },
       {
-        "controle": "Controle 6.x – Nome do controle",
-        "finalidade": "",
-        "risco_tratado": "",
-        "acao": "",
-        "evidencia": ""
+        "controle": "Controle 6.8 – Comunicação de eventos de segurança da informação",
+        "finalidade": "Garantir que colaboradores e demais pessoas envolvidas saibam como comunicar situações que possam representar ameaças ou incidentes de segurança. ",
+        "risco_tratado": "Atraso na identificação de incidentes, continuidade de atividades suspeitas, agravamento de danos, perda de informações e demora na resposta a problemas de segurança.",
+        "acao": "A organização deve disponibilizar canais de comunicação e orientar sobre como utilizá-los.",
+        "evidencia": "Registros de ocorrências, chamados de suporte, formulários de comunicação de incidentes, histórico de notificações e documentação das providências adotadas."
       }
     ]
   },
