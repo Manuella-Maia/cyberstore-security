@@ -69,6 +69,25 @@
         <!-- Aviso de privacidade -->
 
         <!-- Direitos do titular -->
+        <section class="secao-gestao" id="direitos-do-titular" aria-labelledby="titulo-direitos">
+            <h2 id="titulo-direitos">Direitos do titular</h2>
+            <p class="descricao-secao">Simulação educativa do exercício de direitos do titular de dados. Nenhuma
+                solicitação é enviada a servidores nem salva no navegador.</p>
+            <article class="card">
+                <div class="filters" role="group" aria-label="Opções simuladas de direitos do titular">
+                    <div>
+                        <button type="button" class="button" data-direito-titular="consultar">Consultar meus dados</button>
+                    </div>
+                    <div>
+                        <button type="button" class="button" data-direito-titular="corrigir">Corrigir meus dados</button>
+                    </div>
+                    <div>
+                        <button type="button" class="button" data-direito-titular="eliminar">Solicitar eliminação</button>
+                    </div>
+                </div>
+                <p id="direitos-feedback" class="status" role="status" aria-live="polite" hidden></p>
+            </article>
+        </section>
     </main>
 
     <footer class="container">CyberStore Security · SENAI — Missão CyberDev<br>Protótipo educativo, não é uma ferramenta

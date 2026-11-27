@@ -1,6 +1,15 @@
-// Página privacidade.html: validação local do formulário de cadastro sem envio ou persistência.
+// Página privacidade.html: validação local do cadastro e simulação de direitos do titular sem envio.
 
 const EMAIL_SIMPLES_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+const MENSAGENS_DIREITOS = {
+  consultar:
+    'Simulação local (sem envio nem armazenamento): na consulta aos seus dados, seriam exibidos apenas os campos mínimos necessários para a entrega (nome, e-mail e endereço de entrega) referentes ao registro fictício.',
+  corrigir:
+    'Simulação local (sem envio nem armazenamento): na correção dos seus dados, você poderia atualizar informações incompletas, inexatas ou desatualizadas de nome, e-mail ou endereço de entrega.',
+  eliminar:
+    'Simulação local (sem envio nem armazenamento): a solicitação de eliminação depende das condições legais aplicáveis, como o cumprimento de obrigações legais ou regulatórias, execução de contrato ou exercício regular de direitos em processo.',
+};
 
 function validarCampos({ nome, email, endereco }) {
   const erros = [];
@@ -23,7 +32,7 @@ function validarCampos({ nome, email, endereco }) {
   return erros;
 }
 
-export function iniciarPrivacidade() {
+function iniciarCadastro() {
   const form = document.querySelector('[data-demo-form="privacidade-cadastro"]');
   if (!form) return;
 
@@ -64,4 +73,26 @@ export function iniciarPrivacidade() {
     feedback.textContent =
       'Campos válidos na simulação local. Nenhum dado foi enviado ou salvo.';
   });
+}
+
+function iniciarDireitosTitular() {
+  const botoes = document.querySelectorAll('[data-direito-titular]');
+  const feedback = document.querySelector('#direitos-feedback');
+  if (!botoes.length || !feedback) return;
+
+  botoes.forEach((botao) => {
+    botao.addEventListener('click', () => {
+      const acao = botao.dataset.direitoTitular;
+      const mensagem = MENSAGENS_DIREITOS[acao];
+      if (!mensagem) return;
+
+      feedback.hidden = false;
+      feedback.textContent = mensagem;
+    });
+  });
+}
+
+export function iniciarPrivacidade() {
+  iniciarCadastro();
+  iniciarDireitosTitular();
 }
