@@ -200,6 +200,25 @@
                 "Instalar extensões apenas de lojas oficiais e revisar permissões.",
                 "Manter o navegador e o antimalware atualizados."
             ]
+        },
+        {
+            "tipo": "Scareware",
+            "categoria": "Engenharia Social",
+            "descricao": "Usa alertas falsos para induzir o usuário a baixar software malicioso ou pagar por soluções inexistentes.",
+            "sintomas": [
+                "Aparecimento repentino de alertas falsos de vírus, falhas críticas ou invasão no sistema.",
+                "Janelas pop-up difíceis de fechar que bloqueiam a tela ou emitem sons de alarme.",
+                "Redirecionamento automático para páginas que oferecem programas de limpeza ou suporte técnico falso."
+            ],
+            "impactos": [
+                "Pode levar à instalação de malwares reais disfarçados de ferramentas de segurança.",
+                "Pode causar perdas financeiras com a compra de softwares falsos e exposição de dados de cartão de crédito."
+            ],
+            "prevencao": [
+                "Fechar alertas suspeitos usando o Gerenciador de Tarefas ou encerrando a aba do navegador, sem clicar nos botões do aviso.",
+                "Utilizar bloqueadores de pop-ups e manter o navegador e o sistema operacional atualizados.",
+                "Confiar apenas em alertas emitidos diretamente pelo programa antivírus oficial já instalado no dispositivo."
+            ]
         }
     ]
 }
