@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body class="login-page">
+<body class="login-page" data-pagina="login">
     <main class="login-container">
         <section class="login-card">
             <div class="login-header">
@@ -27,11 +27,8 @@
                     <label for="senha">Senha</label>
                     <input type="password" id="senha" name="senha" placeholder="••••••••" required>
                 </div>
-                <p id="feedback" style="margin-top: 10px; font-weight: bold;"></p>
-
-
-
-                <button onclick="login(event)" class="btn btn-full" id="btnEntrar">Entrar no Sistema</button>
+                <p id="feedback" role="status" style="margin-top: 10px; font-weight: bold;"></p>
+                <button type="submit" class="btn btn-full" id="btnEntrar">Entrar no Sistema</button>
             </form>
 
 
@@ -39,7 +36,7 @@
     </main>
 
 
-    <script src="js/api/login.js"></script>
+    <script type="module" src="js/main.js"></script>
 </body>
 
 </html>
